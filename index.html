@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Audrey Pendo | Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+      <script src="bootstrap/js/bootstrap.min.js"></script>
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #001f3f;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #333;
+    }
+
+    .navbar-nav .nav-link {
+      color: #fff !important;
+      font-weight: 600;
+    }
+
+    .navbar-nav .nav-link:hover {
+      color: #007BFF !important;
+    }
+
+    section {
+      padding: 60px 0;
+    }
+
+    /* About */
+    #about img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 4px solid whitesmoke;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+      margin-bottom: 20px;
+    }
+
+    #about p {
+      max-width: 800px;
+      text-align: justify;
+      margin: auto;
+    }
+
+    /* Skills */
+    .skill-card {
+      background-color: #007BFF;
+      border-radius: 15px;
+      color: white;
+      padding: 20px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      width: 150px;
+    }
+
+    .skill-card img {
+      width: 50px;
+      height: 50px;
+    }
+
+    /* Projects */
+    .project img {
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+      max-width: 600px;
+    }
+
+    .btn-custom {
+      background-color: #007BFF;
+      color: #fff;
+      border: none;
+    }
+
+    .btn-custom:hover {
+      background-color: #0056b3;
+    }
+
+    /* Contact */
+    #contact form {
+      background: #0d223f;
+      padding: 30px;
+      border-radius: 10px;
+      max-width: 500px;
+      margin: auto;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    footer ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 0;
+    }
+
+    footer ul li a {
+      color: white;
+      text-decoration: none;
+    }
+
+    footer ul li a:hover {
+      color: #007BFF;
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Audrey Pendo</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+          <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+          <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ABOUT -->
+  <section id="about" class="text-center">
+    <div class="container">
+      <h2 class="mb-4">About Me</h2>
+      <img src="images/photo.jpeg" alt="Audrey Pendo">
+      <p>Hi, I'm Audrey Pendo, a passionate full-stack developer and blockchain enthusiast. With a strong background in web development and a keen interest in decentralized technologies, I focus on building scalable and user-friendly applications. My curiosity and enthusiasm for IT reflect a problem-solving mindset and a willingness to master skills in the digital realm.</p>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class=" text-center">
+    <div class="container">
+      <h2>Education</h2>
+      <p>Currently pursuing a degree in IT.</p>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="text-center">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="project mt-4">
+        <h3>MilkNet</h3>
+        <img src="images/milknet screenshot.PNG" alt="Milknet screenshot" class="img-fluid mb-3">
+        <p>A decentralized blockchain-powered platform designed to enhance transparency, trust, and efficiency in the milk supply chain. It connects farmers directly with consumers, eliminating the need for cooperative bodies in farmer registration and milk verification.</p>
+        <a href="https://milknet-dapp.vercel.app" target="_blank" class="btn btn-custom mt-2">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="text-center ">
+    <div class="container">
+      <h2 class="mb-4">Skills</h2>
+      <div class="d-flex flex-wrap justify-content-center gap-4">
+        <div class="skill-card">
+          <h3>Frontend</h3>
+          <img src="images/html.png" alt="HTML icon">
+          <img src="images/css.png" alt="CSS icon">
+        </div>
+        <div class="skill-card">
+          <h3>Backend</h3>
+          <img src="images/python.jpeg" alt="Python icon">
+          <img src="images/java.png" alt="Java icon">
+        </div>
+        <div class="skill-card">
+          <h3>Blockchain</h3>
+          <img src="images/solidity.png" alt="Solidity icon">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container text-center">
+      <h2 class="mb-3">Contact Me</h2>
+      <p>I'm always open to discussing new opportunities and projects.</p>
+      <form action="mailto:audreypendo777@gmail.com" method="POST" enctype="text/plain">
+        <div class="mb-3 text-start">
+          <label for="name" class="form-label fw-bold">Name:</label>
+          <input type="text" class="form-control" id="name" name="name" placeholder="Your Name" required>
+        </div>
+        <div class="mb-3 text-start">
+          <label for="email" class="form-label fw-bold">Email:</label>
+          <input type="email" class="form-control" id="email" name="email" placeholder="Your Email" required>
+        </div>
+        <div class="mb-3 text-start">
+          <label for="message" class="form-label fw-bold">Message:</label>
+          <textarea class="form-control" id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-custom w-100">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Audrey Pendo. All rights reserved.</p>
+      <p>Connect</p>
+      <ul>
+        <li><a href="https://github.com/odree123" target="_blank"><i class="bi bi-github"></i> GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/audrey-pendo-109656346" target="_blank"><i class="bi bi-linkedin"></i> LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
